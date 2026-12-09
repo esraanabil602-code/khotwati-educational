@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطوتي التعليمية</title>
+<style>
+:root{--ink:#243247;--teal:#247b75;--mint:#eaf6f2;--cream:#fff8e8;--peach:#ffe8dc;--lav:#f0edff;--line:#dce7e3}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#fbfcfa;color:var(--ink);line-height:1.9}
+header{background:linear-gradient(120deg,#eaf6f2,#fff8e8);padding:34px 18px;text-align:center;border-bottom:1px solid var(--line)}
+header h1{font-size:clamp(2rem,5vw,3.2rem);margin:0;color:#205f5b}header p{max-width:720px;margin:10px auto}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:14px;background:white;position:sticky;top:0;border-bottom:1px solid var(--line);z-index:2}
+a,button{font:inherit}nav a,.btn{background:#fff;border:1px solid #cbded8;border-radius:14px;padding:8px 14px;color:#205f5b;text-decoration:none;cursor:pointer}
+main{max-width:1050px;margin:auto;padding:22px 16px}.intro,.panel{border:1px solid var(--line);border-radius:22px;padding:22px;margin:18px 0;background:white}
+h2{color:#205f5b;margin-top:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{padding:18px;border-radius:18px;border:1px solid var(--line);background:var(--mint)}.card:nth-child(2){background:var(--cream)}.card:nth-child(3){background:var(--lav)}
+.card h3{margin-top:0}.tag{display:inline-block;background:#fff;border-radius:99px;padding:2px 10px;font-size:.9rem}
+.activity{background:var(--cream);border:1px solid #f0dfb6;border-radius:18px;padding:18px;margin:12px 0}
+.options{display:flex;flex-wrap:wrap;gap:10px}.options button{border:2px solid #cbded8;border-radius:14px;background:white;padding:12px 18px;cursor:pointer}
+button:focus,a:focus{outline:3px solid #e19b37;outline-offset:3px}.feedback{font-weight:bold;min-height:2em;color:#205f5b}
+footer{text-align:center;padding:24px;color:#52636a}
+.small{font-size:.94rem;color:#52636a}.big{font-size:1.2rem}
+</style></head>
+<body>
+<header>
+ <span class="tag">منصة تعلم مبسطة</span>
+ <h1>خطوتي التعليمية 🌱</h1>
+ <p class="big">نتعلم معًا خطوة بخطوة من خلال صور واضحة، وكلمات بسيطة، وأنشطة قصيرة يمكن تكرارها.</p>
+ <button class="btn" onclick="speak('أهلًا بك في خطوتي التعليمية. هيا نتعلم معًا خطوة بخطوة.')">🔊 استمع إلى الترحيب</button>
+</header>
+<nav aria-label="التنقل الرئيسي">
+ <a href="#start">البداية</a><a href="#feelings">المشاعر</a><a href="#communication">التواصل</a><a href="#routine">روتيني اليومي</a><a href="#game">نشاط تفاعلي</a>
+</nav>
+<main>
+<section id="start" class="intro">
+<h2>أهلًا بك!</h2>
+<p>هذا الموقع يقدم أنشطة تعليمية قصيرة للأطفال ذوي اضطراب طيف التوحد. يمكن للطفل التعلم بمساعدة ولي الأمر أو المعلم، مع إعطاء وقت كافٍ للاستجابة واحترام الفروق الفردية.</p>
+<p class="small">ملاحظة: الأنشطة تعليمية عامة وليست أداة تشخيص أو علاج، ويُفضّل تكييفها وفق احتياجات كل طفل.</p>
+</section>
+<section id="feelings" class="panel">
+<h2>1. نتعرف على المشاعر</h2>
+<p>يمكن أن نشعر بمشاعر مختلفة. لكل شخص طريقته في التعبير عنها.</p>
+<div class="cards">
+ <article class="card"><h3>😊 سعيد</h3><p>قد أشعر بالسعادة عندما ألعب أو أقضي وقتًا ممتعًا.</p><button class="btn" onclick="speak('سعيد. أشعر بالسعادة عندما أفعل شيئًا أحبه.')">🔊 استمع</button></article>
+ <article class="card"><h3>😟 حزين</h3><p>قد أشعر بالحزن عندما أفقد شيئًا أو أحتاج إلى مساعدة.</p><button class="btn" onclick="speak('حزين. يمكنني أن أطلب المساعدة أو أستريح.')">🔊 استمع</button></article>
+ <article class="card"><h3>😌 هادئ</h3><p>أشعر بالهدوء عندما أكون في مكان مريح.</p><button class="btn" onclick="speak('هادئ. يمكنني أخذ وقت هادئ.')">🔊 استمع</button></article>
+</div></section>
+<section id="communication" class="panel">
+<h2>2. أتعلم التواصل</h2>
+<p>يمكنني استخدام الكلمات أو الإشارة أو الصور لطلب ما أحتاج إليه.</p>
+<div class="cards">
+ <article class="card"><h3>أريد المساعدة</h3><p>عندما يكون الشيء صعبًا، أستطيع طلب المساعدة.</p><button class="btn" onclick="speak('أريد المساعدة من فضلك.')">🔊 استمع إلى العبارة</button></article>
+ <article class="card"><h3>أريد استراحة</h3><p>عندما أشعر بالتعب، يمكنني طلب استراحة.</p><button class="btn" onclick="speak('أريد استراحة من فضلك.')">🔊 استمع إلى العبارة</button></article>
+ <article class="card"><h3>انتهيت</h3><p>عندما أنتهي من النشاط، أستطيع أن أقول: انتهيت.</p><button class="btn" onclick="speak('انتهيت من النشاط.')">🔊 استمع إلى العبارة</button></article>
+</div></section>
+<section id="routine" class="panel">
+<h2>3. روتيني اليومي</h2>
+<p>الروتين الواضح يساعدني على معرفة ما سيحدث بعد ذلك. يمكن ترتيب الخطوات حسب يوم الطفل.</p>
+<div class="cards">
+ <article class="card"><h3>🪥 أنظف أسناني</h3><p>أحضر الفرشاة، أضع المعجون، أنظف أسناني، ثم أشطف فمي.</p></article>
+ <article class="card"><h3>🍽️ أتناول الطعام</h3><p>أغسل يديّ، أجلس في مكاني، أتناول الطعام، ثم أنظف مكاني.</p></article>
+ <article class="card"><h3>🎒 أستعد للمدرسة</h3><p>أرتدي ملابسي، أجهز حقيبتي، ثم أستعد للخروج.</p></article>
+</div></section>
+<section id="game" class="panel">
+<h2>4. نشاط تفاعلي: ماذا أقول؟</h2>
+<div class="activity">
+<p class="big"><strong>إذا احتجت إلى مساعدة، ماذا يمكن أن أقول؟</strong></p>
+<div class="options">
+<button onclick="answer(false)">لا أريد</button><button onclick="answer(true)">أريد المساعدة</button><button onclick="answer(false)">إلى اللقاء</button>
+</div><p id="feedback" class="feedback" aria-live="polite"></p>
+<button class="btn" onclick="speak('إذا احتجت إلى مساعدة، يمكنني أن أقول: أريد المساعدة.')">🔊 اقرأ السؤال والاختيارات</button>
+</div>
+</section>
+<section class="panel">
+<h2>إرشادات للمعلم والأسرة</h2>
+<ul><li>استخدموا جملًا قصيرة وتعليمات واضحة.</li><li>اعرضوا نشاطًا واحدًا في كل مرة، وقللوا المشتتات.</li><li>امنحوا الطفل وقتًا كافيًا للاستجابة، ولا تضغطوا عليه.</li><li>استخدموا وسائل التواصل التي تناسب الطفل، بما فيها الصور أو الإشارة أو جهاز التواصل.</li><li>احتفلوا بالمحاولة والتقدم الفردي دون مقارنة الطفل بغيره.</li></ul>
+</section>
+</main>
+<footer>خطوتي التعليمية | محتوى تعليمي تجريبي قابل للتعديل حسب احتياجات المتعلم</footer>
+<script>
+let arabicVoice = null;
+function chooseArabicVoice(){
+  if(!('speechSynthesis' in window)) return;
+  const voices = window.speechSynthesis.getVoices();
+  arabicVoice = voices.find(v => /^ar[-_]EG/i.test(v.lang))
+             || voices.find(v => /^ar/i.test(v.lang))
+             || null;
+}
+if ('speechSynthesis' in window) {
+  chooseArabicVoice();
+  window.speechSynthesis.addEventListener('voiceschanged', chooseArabicVoice);
+}
+function speak(t){
+  if(!('speechSynthesis' in window)){
+    alert('خاصية القراءة الصوتية غير متاحة في هذا المتصفح.');
+    return;
+  }
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(t);
+  u.lang = arabicVoice ? arabicVoice.lang : 'ar-EG';
+  if (arabicVoice) u.voice = arabicVoice;
+  u.rate = 0.78;
+  u.pitch = 1.02;
+  u.volume = 1;
+  u.onend = () => {};
+  window.speechSynthesis.speak(u);
+}
+function answer(ok){
+  let f=document.getElementById('feedback');
+  f.textContent=ok?'أحسنت! الإجابة مناسبة. 🌟':'حاول مرة أخرى. يمكنك طلب المساعدة بقول: أريد المساعدة.';
+  if(ok) speak('أحسنت. الإجابة مناسبة.');
+}
+</script>
+</body></html>
